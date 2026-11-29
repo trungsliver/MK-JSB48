@@ -1,0 +1,188 @@
+==================================================
+LEVEL 1
+Đáp án:
+justify-content: flex-end;
+Ghi chú: Di chuyển ếch sang bên phải theo trục chính ngang.
+
+==================================================
+LEVEL 2
+Đáp án:
+justify-content: center;
+Ghi chú: Căn giữa theo trục chính ngang.
+
+==================================================
+LEVEL 3
+Đáp án:
+justify-content: space-around;
+Ghi chú: Phân bổ khoảng cách đều quanh các phần tử (bao gồm cả hai đầu).
+
+==================================================
+LEVEL 4
+Đáp án:
+justify-content: space-between;
+Ghi chú: Khoảng cách chỉ nằm giữa các phần tử, không có đệm ở sát mép trái/phải như space-around.
+
+==================================================
+LEVEL 5
+Đáp án:
+align-items: flex-end;
+Ghi chú: Căn xuống đáy theo trục phụ dọc. (Trang gốc viết nhầm "align-item").
+
+==================================================
+LEVEL 6
+Đáp án:
+justify-content: center;
+align-items: center;
+Ghi chú: Căn giữa cả theo trục ngang lẫn trục dọc. (Trang gốc viết nhầm "align-item:flex-center" và "justify-content :flex-center").
+
+==================================================
+LEVEL 7
+Đáp án:
+justify-content: space-around;
+align-items: flex-end;
+Ghi chú: Phân bổ đều theo chiều ngang và đưa xuống cuối theo chiều dọc. (Trang gốc ghi "align-item:flex-end;", lưu ý kiểm tra đủ thuộc tính khi chơi trên Flexbox Froggy).
+
+==================================================
+LEVEL 8
+Đáp án:
+flex-direction: row-reverse;
+Ghi chú: Đảo ngược hướng hàng từ phải sang trái. (Trang gốc viết nhầm "justify-content :row-reverse;").
+
+==================================================
+LEVEL 9
+Đáp án:
+flex-direction: column;
+Ghi chú: Chuyển hướng sắp xếp thành cột từ trên xuống dưới.
+
+==================================================
+LEVEL 10
+Đáp án:
+flex-direction: row-reverse;
+justify-content: flex-end;
+Ghi chú: Khi dùng row-reverse, trục chính đổi chiều nên dùng justify-content: flex-end để đưa phần tử về phía đầu của hướng hiển thị mới.
+
+==================================================
+LEVEL 11
+Đáp án:
+flex-direction: column;
+justify-content: flex-end;
+Ghi chú: Sắp xếp theo cột dọc và đẩy xuống dưới cùng.
+
+==================================================
+LEVEL 12
+Đáp án:
+flex-direction: column-reverse;
+justify-content: space-between;
+Ghi chú: Đảo ngược cột từ dưới lên trên và giãn cách đều giữa các phần tử.
+
+==================================================
+LEVEL 13
+Đáp án:
+flex-direction: row-reverse;
+justify-content: center;
+align-items: flex-end;
+Ghi chú: Đảo chiều hàng, căn giữa theo trục ngang và đưa xuống đáy theo trục dọc.
+
+==================================================
+LEVEL 14
+Đáp án:
+.yellow {
+  order: 4;
+}
+Ghi chú: Chỉ cần chỉnh cho 1 hoặc 2 phần tử. Giá trị mặc định của order là 0; số lớn hơn sẽ nằm về cuối, số nhỏ hơn nằm đầu; nếu bằng nhau thì theo thứ tự xuất hiện.
+
+==================================================
+LEVEL 15
+Đáp án:
+.red {
+  order: -1;
+}
+Ghi chú: Dùng order: 0 sẽ không đổi vì mọi phần tử đều đang có order mặc định là 0. Dùng số âm (-1) để đưa lên đầu.
+
+==================================================
+LEVEL 16
+Đáp án:
+.yellow {
+  align-self: flex-end;
+}
+Ghi chú: align-self áp dụng cho từng phần tử riêng lẻ trên trục phụ (hỗ trợ các giá trị như stretch, center, start, end / flex-start, flex-end).
+
+==================================================
+LEVEL 17
+Đáp án:
+.yellow {
+  order: 1;
+  align-self: flex-end;
+}
+Ghi chú: Kết hợp thay đổi thứ tự (order) và căn chỉnh riêng lẻ theo trục phụ (align-self).
+
+==================================================
+LEVEL 18
+Đáp án:
+#pond {
+  display: flex;
+  flex-wrap: wrap;
+}
+Ghi chú: Nếu không bật wrap, các phần tử sẽ bị ép/co lại thay vì xuống dòng. Thuộc tính đặt trên container (#pond), không phải từng item.
+
+==================================================
+LEVEL 19
+Đáp án:
+#pond {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+Ghi chú: Kết hợp hướng cột và cho phép bọc/xuống cột khi hết chiều cao.
+
+==================================================
+LEVEL 20
+Đáp án:
+#pond {
+  display: flex;
+  flex-flow: column wrap;
+}
+Ghi chú: flex-flow là viết tắt của flex-direction và flex-wrap.
+
+==================================================
+LEVEL 21
+Đáp án:
+#pond {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+Ghi chú: align-content điều chỉnh các hàng/cột khi có nhiều dòng (wrap), áp dụng trên container chứ không phải từng item riêng lẻ.
+
+==================================================
+LEVEL 22
+Đáp án:
+#pond {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-end;
+}
+Ghi chú: Đưa các dòng/hàng đã bọc xuống cuối trục phụ.
+
+==================================================
+LEVEL 23
+Đáp án:
+#pond {
+  display: flex;
+  flex-direction: column-reverse;
+  flex-wrap: wrap;
+  align-content: center;
+}
+Ghi chú: Đảo ngược cột, bật wrap và căn giữa các cột theo trục phụ.
+
+==================================================
+LEVEL 24
+Đáp án:
+#pond {
+  display: flex;
+  flex-direction: column-reverse;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  align-content: space-between;
+}
+Ghi chú: Khi thay đổi flex-direction và flex-wrap, hướng của các trục cũng thay đổi theo.

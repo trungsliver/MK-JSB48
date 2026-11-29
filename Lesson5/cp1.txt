@@ -1,0 +1,9 @@
+Quy tắc đặt tên folder cho CP1: [TenLop]_[HoTen]_CP1
+Ví dụ: JSB48_BuiDucTrung_CP1
+
+Các file có trong folder:
+- index.html 
+- style.css
+
+Luyện tập Flexbox: flexboxfroggy.com
+Luyện tập css: flukeout.github.io
