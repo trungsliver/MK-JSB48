@@ -1,0 +1,23 @@
+Xây dựng header & footer cho wesbite VinaTaste (ẩm thực Việt Nam)
+
+Yêu cầu:
+- Chỉ sử dụng HTML, CSS, Bootstrap
+- Bắt buộc có responsive (PC - Tablet - Mobile)
+- Gửi tách riêng các file HTML, CSS
+- Viết đầy đủ hiệu ứng cho các thành phần trên giao diện
+- Sử dụng tone màu phù hợp với phong cách ẩm thực truyền thống
+- Sử dụng font chữ hỗ trợ tiếng việt
+
+Nội dung:
+- Header:
+    + Logo hình tròn (Chèn ảnh) phía bên trái 
+    + Tên website VinaTaste được đặt cạnh Logo
+    + Thanh điều hướng: 
+        . Trang chủ: index.html 
+        . Sản phẩm: products.html
+        . Dịch vụ: services.html
+        . Giới thiệu: about.html
+        . Giỏ hàng (icon): cart.html
+        . Tài khoản (icon): account.html
+- Footer: tự tạo nội dung phù hợp
+- Gửi riêng 2 thẻ header và thẻ footer kèm link Bootstrap và Bootstrap icon
