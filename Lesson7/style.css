@@ -22,3 +22,9 @@ label {
 #cb-label {
     width: fit-content;
 }
+
+.alfa-slab-one-regular {
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
