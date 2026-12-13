@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 7</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h2>Form</h2>
+    <form action="#">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+        <br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Email" required>
+        <br> 
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <br>
+
+        <label for="gender">Gender:</label>
+        <!-- Dạng comboBox -->
+        <select name="gender" id="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+        <br>
+
+        <!-- Dạng radio button -->
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br>
+
+        <label for="dob">DOB:</label>
+        <input type="date" id="dob" name="dob">
+        <br>
+
+        <label for="siblings">Siblings:</label>
+        <input type="number" id="siblings" name="siblings" min="0">
+        <br>
+
+        <label for="avatar">Avatar:</label>
+        <input type="file" id="avatar" name="avatar" accept="image/*">
+        <br>
+
+        <label for="color">Color:</label>
+        <input type="color" id="color" name="color">
+        <br>
+
+        <input type="checkbox" name="cb" id="cb" required>
+        <label for="cb" id="cb-label">I agree to the terms and conditions</label>
+        <br>
+
+        <button type="submit">Submit</button>
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
