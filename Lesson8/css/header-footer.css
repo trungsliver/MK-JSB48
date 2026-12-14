@@ -1,0 +1,456 @@
+/* ==============================
+   GLOBAL
+============================== */
+
+:root {
+    --primary: #9F2925;
+    --primary-dark: #741C19;
+    --secondary: #D9A441;
+    --cream: #FFF9EF;
+    --text-dark: #3E2B22;
+    --text-light: #F8EBDD;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    color: var(--text-dark);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--cream);
+    border-bottom: 2px solid rgba(159, 41, 37, 0.12);
+    box-shadow: 0 3px 15px rgba(62, 43, 34, 0.06);
+}
+
+.main-header .navbar {
+    padding: 12px 0;
+}
+
+/* Brand */
+
+.brand-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: 25px;
+}
+
+.brand-logo {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--secondary);
+    padding: 2px;
+    background: white;
+    transition: transform 0.4s ease;
+}
+
+.brand-wrapper:hover .brand-logo {
+    transform: rotate(10deg) scale(1.08);
+}
+
+.brand-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--primary);
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+}
+
+.brand-slogan {
+    font-size: 10px;
+    font-weight: 600;
+    color: #97734B;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+/* Navigation */
+
+.navbar-nav {
+    gap: 8px;
+}
+
+.main-header .nav-link {
+    position: relative;
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 15px !important;
+    transition: color 0.3s ease;
+}
+
+.main-header .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 15px;
+    bottom: 5px;
+    width: 0;
+    height: 2px;
+    background: var(--secondary);
+    transition: width 0.3s ease;
+}
+
+.main-header .nav-link:hover,
+.main-header .nav-link.active {
+    color: var(--primary);
+}
+
+.main-header .nav-link:hover::after,
+.main-header .nav-link.active::after {
+    width: calc(100% - 30px);
+}
+
+/* Navigation Icons */
+
+.main-header .nav-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(159, 41, 37, 0.2);
+    border-radius: 50%;
+    margin-left: 5px;
+    padding: 0 !important;
+    transition: all 0.3s ease;
+}
+
+.main-header .nav-icon::after {
+    display: none;
+}
+
+.main-header .nav-icon i {
+    font-size: 19px;
+}
+
+.main-header .nav-icon:hover {
+    color: white;
+    background: var(--primary);
+    border-color: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(159, 41, 37, 0.2);
+}
+
+/* Mobile Toggle */
+
+.custom-toggler {
+    border: 1px solid var(--primary);
+    padding: 7px 10px;
+}
+
+.custom-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(159, 41, 37, 0.15);
+}
+
+.custom-toggler .navbar-toggler-icon {
+    filter: sepia(1) saturate(5) hue-rotate(310deg);
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.main-footer {
+    background: #351F1B;
+    color: var(--text-light);
+}
+
+/* Footer Main */
+
+.footer-main {
+    padding: 65px 0 50px;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(217, 164, 65, 0.08), transparent 30%),
+        #351F1B;
+}
+
+/* Footer Brand */
+
+.footer-brand-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.footer-logo-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--secondary);
+    color: #351F1B;
+    border-radius: 50%;
+    font-size: 23px;
+}
+
+.footer-brand-heading span {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--secondary);
+}
+
+.footer-description {
+    max-width: 360px;
+    color: #D4C2B7;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+/* Social Media */
+
+.footer-socials {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary);
+    border: 1px solid rgba(217, 164, 65, 0.5);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #351F1B;
+    background: var(--secondary);
+    border-color: var(--secondary);
+    transform: translateY(-5px);
+}
+
+/* Footer Columns */
+
+.footer-column h5 {
+    position: relative;
+    color: var(--secondary);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+}
+
+.footer-column h5::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 35px;
+    height: 2px;
+    background: var(--primary);
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 14px;
+}
+
+.footer-column ul li a {
+    color: #D4C2B7;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: var(--secondary);
+    padding-left: 7px;
+}
+
+/* Contact */
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+    color: #D4C2B7;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.contact-item i {
+    color: var(--secondary);
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+/* Footer Bottom */
+
+.footer-bottom {
+    background: #281714;
+    border-top: 1px solid rgba(217, 164, 65, 0.2);
+    padding: 20px 0;
+}
+
+.copyright,
+.footer-made {
+    color: #BCA99F;
+    font-size: 12px;
+    margin: 0;
+}
+
+.copyright strong {
+    color: var(--secondary);
+}
+
+.footer-made i {
+    color: #D9534F;
+    margin: 0 3px;
+}
+
+
+/* ==============================
+   RESPONSIVE TABLET
+============================== */
+
+@media (max-width: 991.98px) {
+
+    .main-header .navbar {
+        padding: 10px 0;
+    }
+
+    .navbar-collapse {
+        padding: 15px 0 5px;
+    }
+
+    .navbar-nav {
+        align-items: stretch !important;
+        gap: 3px;
+    }
+
+    .main-header .nav-link {
+        padding: 11px 12px !important;
+    }
+
+    .main-header .nav-link::after {
+        display: none;
+    }
+
+    .main-header .nav-link:hover {
+        background: rgba(159, 41, 37, 0.06);
+        border-radius: 6px;
+    }
+
+    .main-header .nav-icon {
+        display: inline-flex;
+        margin: 5px 5px 5px 0;
+    }
+
+    .footer-main {
+        padding: 50px 0 35px;
+    }
+}
+
+
+/* ==============================
+   RESPONSIVE MOBILE
+============================== */
+
+@media (max-width: 575.98px) {
+
+    .brand-logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .brand-name {
+        font-size: 23px;
+    }
+
+    .brand-slogan {
+        font-size: 9px;
+    }
+
+    .brand-wrapper {
+        gap: 8px;
+    }
+
+    .custom-toggler {
+        padding: 5px 8px;
+    }
+
+    .footer-main {
+        padding: 40px 0 30px;
+    }
+
+    .footer-brand-heading span {
+        font-size: 25px;
+    }
+
+    .footer-description {
+        font-size: 12px;
+    }
+
+    .footer-column h5 {
+        font-size: 14px;
+        margin-bottom: 18px;
+    }
+
+    .footer-column ul li a,
+    .contact-item {
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+        padding: 17px 0;
+    }
+
+    .copyright,
+    .footer-made {
+        font-size: 11px;
+    }
+}
+
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
