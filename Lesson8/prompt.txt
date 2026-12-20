@@ -59,3 +59,66 @@ Nội dung:
     + Có hiệu ứng hover cho các card, nút bấm
     + Đảm bảo ảnh minh họa tương ứng với tên món ăn
 - Tự thêm và điều chỉnh nội dung cho phù hợp
+
+================================================================================
+Xây dựng main content của trang cart.html cho wesbite VinaTaste (ẩm thực Việt Nam)
+
+Yêu cầu:
+- Chỉ sử dụng HTML, CSS, Bootstrap
+- Bắt buộc có responsive (PC - Tablet - Mobile)
+- Gửi tách riêng các file HTML, CSS
+- Viết đầy đủ hiệu ứng cho các thành phần trên giao diện
+- Sử dụng tone màu phù hợp với phong cách ẩm thực truyền thống
+- Sử dụng font chữ hỗ trợ tiếng việt
+
+Nội dung:
+- Hiển thị mẫu 3 món ăn trong giỏ hàng (kèm số lượng, đơn giá,...)
+- Hiển thị tóm tắt thông tin thanh toán:
+    + số lượng sản phẩm, tổng tiền
+    + chọn phương thức thanh toán: COD, Card, QR
+    + ô nhập thông tin: tên người nhận, địa chỉ nhận, ghi chú,..
+- Hiển thị các món ăn kèm gợi ý (đồ ăn liên quan, đồ uống, món ăn kèm,..)
+- Tự thêm nội dung phù hợp
+
+=======================================================================================
+Xây dựng main content của trang account.html cho wesbite VinaTaste (ẩm thực Việt Nam)
+
+Yêu cầu:
+- Chỉ sử dụng HTML, CSS, Bootstrap
+- Bắt buộc có responsive (PC - Tablet - Mobile)
+- Gửi tách riêng các file HTML, CSS
+- Viết đầy đủ hiệu ứng cho các thành phần trên giao diện
+- Sử dụng tone màu phù hợp với phong cách ẩm thực truyền thống
+- Sử dụng font chữ hỗ trợ tiếng việt
+
+Nội dung:
+- Form đăng ký - đăng nhập - chỉnh sửa thông tin, hiển thị thông tin tài khoản
+- Tự thêm nội dung phù hợp
+
+==================================================================================
+Xây dựng main content của trang about.html cho wesbite VinaTaste (ẩm thực Việt Nam)
+
+Yêu cầu:
+- Chỉ sử dụng HTML, CSS, Bootstrap
+- Bắt buộc có responsive (PC - Tablet - Mobile)
+- Gửi tách riêng các file HTML, CSS
+- Viết đầy đủ hiệu ứng cho các thành phần trên giao diện
+- Sử dụng tone màu phù hợp với phong cách ẩm thực truyền thống
+- Sử dụng font chữ hỗ trợ tiếng việt
+
+Nội dung:
+- Tự thêm nội dung phù hợp
+
+==================================================================================
+Xây dựng main content của trang services.html cho wesbite VinaTaste (ẩm thực Việt Nam)
+
+Yêu cầu:
+- Chỉ sử dụng HTML, CSS, Bootstrap
+- Bắt buộc có responsive (PC - Tablet - Mobile)
+- Gửi tách riêng các file HTML, CSS
+- Viết đầy đủ hiệu ứng cho các thành phần trên giao diện
+- Sử dụng tone màu phù hợp với phong cách ẩm thực truyền thống
+- Sử dụng font chữ hỗ trợ tiếng việt
+
+Nội dung:
+- Tự thêm nội dung phù hợp
