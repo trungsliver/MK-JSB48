@@ -38,3 +38,24 @@ Nội dung:
 - Hiển thị các món ăn nổi bật của website và có thông tin ngắn gọn
 - Phương thức liên hệ đặt bàn
 - Tự tạo thêm nội dung phù hợp
+
+================================================================================
+Xây dựng main content của trang products.html cho wesbite VinaTaste (ẩm thực Việt Nam)
+
+Yêu cầu:
+- Chỉ sử dụng HTML, CSS, Bootstrap
+- Bắt buộc có responsive (PC - Tablet - Mobile)
+- Gửi tách riêng các file HTML, CSS
+- Viết đầy đủ hiệu ứng cho các thành phần trên giao diện
+- Sử dụng tone màu phù hợp với phong cách ẩm thực truyền thống
+- Sử dụng font chữ hỗ trợ tiếng việt
+
+Nội dung:
+- Thanh tìm kiếm theo tên ở phía trên
+- Có cột (phía bên trái) lọc theo danh mục, khu vực, giá tiền
+- Phần còn lại hiển thị danh sách các món ăn
+    + 1 card món ăn có các thông tin: ảnh minh họa, tên món ăn, mô tả, khu vực, tag, giá tiền, nút thêm vào giỏ hàng, nút yêu thích, đánh giá,...
+    + Đảm bảo kích thước card bằng nhau, kích thước ảnh bằng nhau (điều chỉnh kích thước phù hợp)
+    + Có hiệu ứng hover cho các card, nút bấm
+    + Đảm bảo ảnh minh họa tương ứng với tên món ăn
+- Tự thêm và điều chỉnh nội dung cho phù hợp

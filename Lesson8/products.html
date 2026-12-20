@@ -81,6 +81,263 @@
     </header>
 
     <!-- ======================== MAIN CONTENT ========================= -->
+    <main class="products-page">
+        <section class="products-hero">
+            <div class="container">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb products-breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Thực đơn</li>
+                    </ol>
+                </nav>
+                <p class="products-kicker">Hương vị quê nhà, trọn vẹn ba miền</p>
+                <h1>Thực đơn VinaTaste</h1>
+                <p>Chọn món ngon yêu thích, để chúng tôi mang hương vị Việt đến bàn ăn của bạn.</p>
+
+                <form class="product-search" action="products.html" method="get" role="search">
+                    <label class="visually-hidden" for="dishSearch">Tìm món ăn</label>
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                    <input id="dishSearch" name="q" type="search" placeholder="Bạn đang tìm món gì? Ví dụ: phở, bún chả..." autocomplete="off">
+                    <button type="submit" class="btn search-button">Tìm món</button>
+                </form>
+                <div class="popular-searches">
+                    <span>Gợi ý:</span>
+                    <a href="#pho-bo">Phở bò</a>
+                    <a href="#bun-cha">Bún chả</a>
+                    <a href="#goi-cuon">Gỏi cuốn</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section">
+            <div class="container">
+                <div class="catalog-layout">
+                    <aside class="filter-sidebar" aria-label="Bộ lọc món ăn">
+                        <div class="filter-heading">
+                            <h2><i class="bi bi-sliders"></i> Bộ lọc</h2>
+                            <a href="products.html" class="filter-reset">Xóa lọc</a>
+                        </div>
+                        <form action="products.html" method="get" class="filter-form">
+                            <fieldset class="filter-group">
+                                <legend>Danh mục</legend>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="category" value="mon-nuoc"><span>Món nước</span><small>08</small></label>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="category" value="mon-chinh"><span>Món chính</span><small>12</small></label>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="category" value="mon-cuon"><span>Món cuốn</span><small>06</small></label>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="category" value="mon-an-nhe"><span>Món ăn nhẹ</span><small>05</small></label>
+                            </fieldset>
+
+                            <fieldset class="filter-group">
+                                <legend>Khu vực</legend>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="region" value="mien-bac"><span>Miền Bắc</span></label>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="region" value="mien-trung"><span>Miền Trung</span></label>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="region" value="mien-nam"><span>Miền Nam</span></label>
+                            </fieldset>
+
+                            <fieldset class="filter-group">
+                                <legend>Khoảng giá</legend>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="price" value="under-50000"><span>Dưới 50.000đ</span></label>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="price" value="50000-100000"><span>50.000đ – 100.000đ</span></label>
+                                <label class="filter-option"><input class="form-check-input" type="checkbox" name="price" value="over-100000"><span>Trên 100.000đ</span></label>
+                            </fieldset>
+                            <button type="submit" class="btn apply-filter">Áp dụng bộ lọc</button>
+                        </form>
+                        <div class="sidebar-note">
+                            <i class="bi bi-heart"></i>
+                            <p>Món ăn được chuẩn bị tươi mới mỗi ngày, đậm đà hương vị quê nhà.</p>
+                        </div>
+                    </aside>
+
+                    <div class="catalog-content">
+                        <div class="catalog-toolbar">
+                            <div>
+                                <p class="catalog-eyebrow">Món ngon dành cho bạn</p>
+                                <h2>Khám phá thực đơn</h2>
+                                <p class="catalog-count">Đang xem <strong>9 món ăn nổi bật</strong></p>
+                            </div>
+                            <div class="sort-control">
+                                <label for="sortDishes">Sắp xếp:</label>
+                                <select id="sortDishes" class="form-select" name="sort">
+                                    <option value="popular">Phổ biến nhất</option>
+                                    <option value="rating">Đánh giá cao</option>
+                                    <option value="price-low">Giá thấp đến cao</option>
+                                    <option value="price-high">Giá cao đến thấp</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row g-4 product-grid">
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100" id="pho-bo">
+                                    <div class="product-image-wrap">
+                                        <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=800&q=80" alt="Tô phở bò nóng với bánh phở, thịt bò và rau thơm" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-signature">Đặc trưng</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Phở bò gia truyền vào yêu thích"><i class="bi bi-heart"></i></button>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Bắc</span><span class="rating"><i class="bi bi-star-fill"></i> 4.9 <small>(128)</small></span></div>
+                                        <h3>Phở bò gia truyền</h3>
+                                        <p class="product-description">Nước dùng ninh chậm thơm ngọt, bánh phở mềm và thịt bò tươi thái mỏng.</p>
+                                        <div class="product-tags"><span>Món nước</span><span>Bán chạy</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">65.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100" id="bun-cha">
+                                    <div class="product-image-wrap">
+                                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Thịt nướng vàng thơm dùng kèm rau tươi" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-popular">Yêu thích</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Bún chả Hà Nội vào yêu thích"><i class="bi bi-heart"></i></button>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Bắc</span><span class="rating"><i class="bi bi-star-fill"></i> 4.8 <small>(96)</small></span></div>
+                                        <h3>Bún chả Hà Nội</h3>
+                                        <p class="product-description">Chả nướng than hoa dậy mùi, ăn cùng bún tươi, rau xanh và nước chấm chua ngọt.</p>
+                                        <div class="product-tags"><span>Món chính</span><span>Nướng than hoa</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">59.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100" id="goi-cuon">
+                                    <div class="product-image-wrap">
+                                        <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb?auto=format&fit=crop&w=800&q=80" alt="Gỏi cuốn tôm thịt cuộn bánh tráng với rau thơm" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-fresh">Tươi mỗi ngày</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Gỏi cuốn tôm thịt vào yêu thích"><i class="bi bi-heart"></i></button>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Nam</span><span class="rating"><i class="bi bi-star-fill"></i> 4.8 <small>(74)</small></span></div>
+                                        <h3>Gỏi cuốn tôm thịt</h3>
+                                        <p class="product-description">Tôm, thịt, bún và rau thơm cuốn bánh tráng mỏng, dùng kèm nước chấm nhà làm.</p>
+                                        <div class="product-tags"><span>Món cuốn</span><span>Ít dầu mỡ</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">45.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100">
+                                    <div class="product-image-wrap">
+                                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" alt="Nem rán vàng giòn được bày cùng rau sống" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-signature">Giòn thơm</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Nem rán truyền thống vào yêu thích"><i class="bi bi-heart"></i></button>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Bắc</span><span class="rating"><i class="bi bi-star-fill"></i> 4.7 <small>(83)</small></span></div>
+                                        <h3>Nem rán truyền thống</h3>
+                                        <p class="product-description">Nhân thịt và rau củ đậm đà trong lớp bánh đa nem vàng giòn, thơm nóng.</p>
+                                        <div class="product-tags"><span>Món ăn nhẹ</span><span>4 chiếc</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">49.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100">
+                                    <div class="product-image-wrap">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/C%C3%A1_kho_t%E1%BB%99%2C_c%C3%A1_h%C3%BA.jpg" alt="Cá hú kho tộ trong niêu đất" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-popular">Cơm nhà</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Cá kho tộ vào yêu thích"><i class="bi bi-heart"></i></button>
+                                        <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:C%C3%A1_kho_t%E1%BB%99,_c%C3%A1_h%C3%BA.jpg" target="_blank" rel="noopener noreferrer">Ảnh: Charles Haynes</a>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Nam</span><span class="rating"><i class="bi bi-star-fill"></i> 4.9 <small>(102)</small></span></div>
+                                        <h3>Cá kho tộ</h3>
+                                        <p class="product-description">Cá kho mềm thấm vị nước màu, tiêu thơm và chút cay nhẹ, ăn cùng cơm nóng.</p>
+                                        <div class="product-tags"><span>Món chính</span><span>Đậm vị</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">89.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100">
+                                    <div class="product-image-wrap">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Mi_Quang_at_Ngoc_Mai_%28with_noodles_uncovered%29.jpg" alt="Tô mì Quảng với sợi mì và các loại rau ăn kèm" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-signature">Đặc sản</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Mì Quảng tôm thịt vào yêu thích"><i class="bi bi-heart"></i></button>
+                                        <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Mi_Quang_at_Ngoc_Mai_(with_noodles_uncovered).jpg" target="_blank" rel="noopener noreferrer">Ảnh: Assassas77</a>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Trung</span><span class="rating"><i class="bi bi-star-fill"></i> 4.8 <small>(67)</small></span></div>
+                                        <h3>Mì Quảng tôm thịt</h3>
+                                        <p class="product-description">Sợi mì vàng dai, tôm thịt rim đậm đà, ăn cùng bánh tráng mè và rau sống.</p>
+                                        <div class="product-tags"><span>Món nước</span><span>Đặc sản Quảng Nam</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">69.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100">
+                                    <div class="product-image-wrap">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Banh_Xeo_with_fish_sauce_and_vegetables.jpg" alt="Bánh xèo Việt Nam dùng cùng rau sống và nước mắm" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-fresh">Vỏ giòn rụm</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Bánh xèo miền Tây vào yêu thích"><i class="bi bi-heart"></i></button>
+                                        <a class="photo-credit" href="https://www.hungryhuy.com/banh-xeo-savory-vietnamese-crepes/" target="_blank" rel="noopener noreferrer">Ảnh: HungryHuy</a>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Nam</span><span class="rating"><i class="bi bi-star-fill"></i> 4.7 <small>(58)</small></span></div>
+                                        <h3>Bánh xèo miền Tây</h3>
+                                        <p class="product-description">Bánh vàng giòn rụm, nhân tôm thịt đầy đặn, cuốn rau xanh chấm nước mắm chua ngọt.</p>
+                                        <div class="product-tags"><span>Món chính</span><span>Rau vườn</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">75.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100">
+                                    <div class="product-image-wrap">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Bun-Bo-Hue-from-Huong-Giang-2011.jpg" alt="Bát bún bò Huế với thịt bò và rau thơm" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-popular">Đậm đà</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Bún bò Huế vào yêu thích"><i class="bi bi-heart"></i></button>
+                                        <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Bun-Bo-Hue-from-Huong-Giang-2011.jpg" target="_blank" rel="noopener noreferrer">Ảnh: Khamtran</a>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Trung</span><span class="rating"><i class="bi bi-star-fill"></i> 4.8 <small>(91)</small></span></div>
+                                        <h3>Bún bò Huế</h3>
+                                        <p class="product-description">Nước dùng thơm sả, vị cay nồng đặc trưng, ăn cùng bún sợi to và rau tươi.</p>
+                                        <div class="product-tags"><span>Món nước</span><span>Cay nhẹ</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">69.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col-sm-6 col-xl-4">
+                                <article class="product-card h-100">
+                                    <div class="product-image-wrap">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Vietnamese_bowl_of_grilled_pork%2C_bun_thit_nuong.jpg" alt="Tô bún thịt nướng với thịt heo nướng và rau thơm" class="product-image" loading="lazy">
+                                        <span class="product-tag tag-fresh">Thanh mát</span>
+                                        <button class="favorite-button" type="button" aria-label="Thêm Bún thịt nướng vào yêu thích"><i class="bi bi-heart"></i></button>
+                                        <a class="photo-credit" href="https://www.hungryhuy.com/bun-thit-nuong-recipe-vietnamese-grilled-pork-noodles/" target="_blank" rel="noopener noreferrer">Ảnh: HungryHuy</a>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-meta"><span><i class="bi bi-geo-alt"></i> Miền Nam</span><span class="rating"><i class="bi bi-star-fill"></i> 4.6 <small>(52)</small></span></div>
+                                        <h3>Bún thịt nướng</h3>
+                                        <p class="product-description">Thịt nướng thơm mềm, bún tươi, rau sống, đồ chua và nước mắm pha vừa vị.</p>
+                                        <div class="product-tags"><span>Món chính</span><span>Đủ vị</span></div>
+                                        <div class="product-card-footer"><strong class="product-price">59.000đ</strong><a href="cart.html" class="add-cart-button"><i class="bi bi-bag-plus"></i><span>Thêm vào giỏ</span></a></div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <nav class="product-pagination" aria-label="Điều hướng trang sản phẩm">
+                            <a href="#" class="pagination-arrow disabled" aria-label="Trang trước"><i class="bi bi-chevron-left"></i></a>
+                            <a href="#" class="pagination-number active" aria-current="page">1</a>
+                            <a href="#" class="pagination-number">2</a>
+                            <a href="#" class="pagination-number">3</a>
+                            <span class="pagination-dots">…</span>
+                            <a href="#" class="pagination-arrow" aria-label="Trang tiếp theo"><i class="bi bi-chevron-right"></i></a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- ======================== FOOTER ========================= -->
     <footer class="main-footer">
