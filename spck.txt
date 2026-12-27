@@ -1,0 +1,16 @@
+Thứ tự thuyết trình JSB48
+
+1. Bảo An: Website giới thiệu tranh & các tác phẩm nghệ thuật
+
+2. Nhật Minh: Website GamingX (TMĐT kinh doanh gaming gear + Giới thiệu games)
+
+3. Hoàng Anh: Website du lịch (giới thiệu địa điểm du lịch & đặt tour)
+
+4. Trí Thành: Website Techzone (kinh doanh sản phẩm điện tử, công nghệ)
+
+5. Đức Anh: Website giới thiệu và bán sách
+
+6. Bảo Lam: Website Toán học (các khóa học online môn toán)
+
+7. Vũ Hoàng: Website kinh doanh sản phẩm thời trang
+
