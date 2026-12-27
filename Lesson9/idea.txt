@@ -1,0 +1,8 @@
+Nêu ý tưởng SPCK
+
+1. Tên và mục đích của sản phẩm.
+2. Đối tượng người dùng.
+3. Danh sách chức năng chính (chỉ cần xây dựng giao diện cho chức năng).
+4. Danh sách các trang cần xây dựng.
+5. Giao diện tham khảo hoặc bản thiết kế sơ bộ.
+6. Kế hoạch triển khai sản phẩm.

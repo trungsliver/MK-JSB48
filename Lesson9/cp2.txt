@@ -1,0 +1,10 @@
+Quy tắc đặt tên folder cho CP1: [TenLop]_[HoTen]_CP2
+Ví dụ: JSB48_BuiDucTrung_CP2
+
+Các file có trong folder:
+- index.html 
+- style.css
+
+Làm bài trên Denise
+
+Danh sách trừ điểm
